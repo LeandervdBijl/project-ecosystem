@@ -1,6 +1,6 @@
 # OpenSTEF
 
-**Last Updated:** 2026-03-13
+**Last Updated:** 2026-10-21
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@
 ## Basic Info
 
 - LF Energy webpage: https://lfenergy.org/projects/openstef/
-- Website:
+- Website: https://openstef.energy/
 - Code: https://github.com/OpenSTEF
 - Documentation:
 	- Code: https://openstef.github.io/openstef/index.html
@@ -26,7 +26,7 @@
 	- Community meetings: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/32278358/OpenSTEF+four-weekly+community+meeting
  	- Co-coding sessions: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/919437342/OpenSTEF+Co-coding+Sessions
   	- TSC meetings: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/32278002/OpenSTEF+Technical+Steering+Committee and https://zoom-lfx.platform.linuxfoundation.org/meetings/openstef?view=month
-- LinkedIn:
+- LinkedIn: https://www.linkedin.com/showcase/openstef
 - Community:
 	- Mailing List:
 	- Slack: https://lfenergy.slack.com/archives/C04P56MSM40
@@ -35,15 +35,15 @@
 
 ## Description
 
-Automated machine learning pipelines for short-term (up to 48 hours ahead) energy load forecasting.
+OpenSTEF (Open Short-Term Energy Forecasting) is an open source Python package that provides automated machine learning pipelines for short-term energy load forecasting.
 
 ## Overview
 
-OpenSTEF (Short-Term Energy Forecasting) provides automated machine learning pipelines that forecast energy load at specific locations up to 48 hours ahead. Given a time series of measured load, OpenSTEF combines it with external predictors — weather forecasts, market prices, and typical demand profiles — to produce probabilistic forecasts with confidence intervals. The system handles the full workflow from data validation through feature engineering, model training, forecasting, and evaluation, requiring minimal data science expertise to operate. For electricity grid applications, OpenSTEF includes dedicated solar and wind generation forecasting modules whose outputs feed into the load prediction pipeline as input features, accounting for behind-the-meter generation impact on net load.
 
-Accurate short-term load forecasts are essential for managing congested distribution grids. As electrification and distributed generation push grid assets closer to their limits, operators need to anticipate overloads hours or days ahead to take preventive action — whether through flexibility markets, redispatch, or curtailment. Without reliable forecasts, operators must either over-build the grid or react to congestion after it occurs. OpenSTEF enables proactive congestion management by providing forecasts at individual substations and feeder routes, allowing operators to identify where and when capacity limits will be exceeded and initiate market-based responses in time.
+OpenSTEF provides automated machine learning pipelines that forecast energy load at specific locations up to two weeks ahead.
 
-OpenSTEF is deployed in production at Alliander (the largest Dutch DSO), where it delivers operational forecasts at hundreds of grid locations. At Alliander, OpenSTEF is part of the "Grid-as-a-Service" congestion management pipeline: OpenSTEF forecasts load, Power Grid Model performs network calculations to identify congestion, and Shapeshifter coordinates flexibility market responses to resolve it. Beyond electricity grids, Sigholm uses OpenSTEF as the forecasting engine for its Aurora by Sigholm platform, which optimizes district heating and combined heat and power production across Sweden, Norway, and Finland — demonstrating the framework's adaptability to thermal energy systems.
+OpenSTEF is collaboratively developed by a growing community of grid operators, technology vendors, researchers, and energy-sector experts, and is hosted at LF Energy. It generates probabilistic forecasts for hours to days ahead for any given energy signal, enabling grid operators, energy companies, and researchers to anticipate congestion, support grid safety analysis, and optimize flexible assets. The latest release, OpenSTEF 4, introduces a fully redesigned modular architecture that broadens the range of forecasting applications and reduces implementation effort.
+
 
 ## Technical Profile
 
